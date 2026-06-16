@@ -1,0 +1,6 @@
+/projeto-triagem-infecciosa
+│
+├── README.md                 # A documentação que os professores vão ler
+├── requirements.txt          # Lista de bibliotecas (pandas, scikit-learn, etc.)
+├── dados_srag_simulados.csv  # A base de dados em CSV
+└── agente_triagem.py         # O código principal do seu agente
